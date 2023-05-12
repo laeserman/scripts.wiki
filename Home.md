@@ -2,7 +2,7 @@
 
 Note: This wiki describes how to go from raw sequence data to results for target capture data with no coding background. Many of these steps have alternatives that you are free to explore. This just shows one approach. This tutorial also assumes you are working on a Windows computer with root access to install software. 
 
-**Download and install programs**
+## Download and install programs
 1. Install Ubuntu for Windows - https://learn.microsoft.com/en-us/windows/wsl/install; PUTTY is an alternative
 
 1. Download and install Filezilla Client - https://filezilla-project.org/
@@ -47,7 +47,8 @@ Note: This wiki describes how to go from raw sequence data to results for target
    
      `sudo apt-get install ncbi-blast+`
 
-1. 
+## Set Up Project Directories
+
 
 
 
