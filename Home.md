@@ -1,5 +1,7 @@
 # **Population Genetics using Target Capture Data**
 
+Note: This wiki describes how to go from raw sequence data to results for target capture data with no coding background. Many of these steps have alternatives that you are free to explore. This just shows one approach. This tutorial also assumes you are working on a Windows computer with root access to install software. 
+
 **Download and install programs**
 1. Install Ubuntu for Windows - https://learn.microsoft.com/en-us/windows/wsl/install; PUTTY is an alternative
 
@@ -16,7 +18,38 @@
 
      `mkdir Programs`
 
-1. Ensure that wget is installed. Type “wget” into the terminal.
+1. Ensure that wget is installed. wget is a program that allows you to download files from links directly to your computer. Type “wget” into the terminal.
 
      `wget`
+
+      This should return:
+
+     `wget: missing URL
+     Usage: wget [OPTION]... [URL]...
+     Try wget --help for more options.`
+
+1. Install python
+     `sudo apt-get install python`
+
+1. Install conda: https://docs.conda.io/en/latest/miniconda.html#linux-installers
+     - Right click on the correct conada installer for your version of python
+     - Type "wget" then paste the link
+
+1. Install standard programs: emacs, gunzip, tar, perl, python, screen, pip
+
+     For example:
+
+     `sudo apt-get install python3`
+
+1. Install all HybPiper dependencies: https://github.com/mossmatters/HybPiper
+
+     For example:
+   
+     `sudo apt-get install ncbi-blast+`
+
+1. 
+
+
+
+
 
