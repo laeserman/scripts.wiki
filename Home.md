@@ -1,4 +1,4 @@
-# **Population Genetics using Target Capture Data**
+# **Phylogenomics and Population Genomics using Target Capture Data**
 
 Note: This wiki describes how to go from raw sequence data to results for target capture data with no coding background. Many of these steps have alternatives that you are free to explore. This just shows one approach. This tutorial also assumes you are working on a Windows computer with root access to install software. 
 
