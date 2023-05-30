@@ -35,7 +35,7 @@ Note: This wiki describes how to go from raw sequence data to results for target
      - Right click on the correct conada installer for your version of python
      - Type "wget" then paste the link
 
-1. Install standard programs: emacs, gunzip, tar, perl, python, screen, pip
+1. Install standard programs: emacs, gunzip, tar, perl, python, screen, conda
 
      For example:
 
@@ -46,13 +46,10 @@ Note: This wiki describes how to go from raw sequence data to results for target
      For example:
    
      `sudo apt-get install ncbi-blast+`
+     `conda install seaborn`
+     `conda install -c conda-forge pebble`
 
 1. Learn to use screen and emacs. Screen is a unix program that allows you to start a program and leave it running even if you logout of the terminal. Emacs is a text editing program. Other equivalent programs include nano, vi, vim, etc.ve. I prefer emacs because it automatically saves a copy of your previous file version in case you save a mistake.
 
 ## Set Up Project Directories
-
-
-
-
-
 
