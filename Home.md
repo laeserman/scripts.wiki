@@ -9,7 +9,7 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Open Ubuntu and navigate to your “Documents” folder
      - Use the “cd” command to change directories
-     - In Linux, a folder is often referred to as a directory
+     - In Linux, a folder = a directory
 
      `cd /mnt/c/Users/leserman/Documents`
 
@@ -18,7 +18,7 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
      `mkdir Programs`
 
-1. Ensure that wget is installed. wget is a program that allows you to download files from links directly to your computer. Type “wget” into the terminal.
+1. Install wget, a program that allows you to download files from links directly to your computer. Type “wget” into the terminal.
 
      `wget`
 
@@ -35,7 +35,7 @@ Note: This wiki describes how to go from raw sequence data to results for target
      - Right click on the correct conada installer for your version of python
      - Type "wget" then paste the link
 
-1. Install standard programs: emacs, gunzip, tar, perl, python, screen, conda
+1. Install other standard programs: emacs, gunzip, tar, perl, python, screen, conda
 
      For example:
 
@@ -53,3 +53,7 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 ## Set Up Project Directories
 
+1. Make three project specific folders: 
+     Data - this is for permanent data storage
+     Assembly
+     Analysis
