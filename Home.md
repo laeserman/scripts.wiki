@@ -54,6 +54,9 @@ Note: This wiki describes how to go from raw sequence data to results for target
 ## Set Up Project Directories
 
 1. Make three project specific folders: 
+     
      Data - this is for permanent data storage
+     
      Assembly
+     
      Analysis
