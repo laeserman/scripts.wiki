@@ -60,3 +60,10 @@ Note: This wiki describes how to go from raw sequence data to results for target
      Assembly
      
      Analysis
+
+1. Move fastq.gz files into the Assembly folder. Each sample will come with 8 files named "L001" "L002" "L003" and "L004" for each read orientation, i.e. R1 and R2. Concatenate the 4 R1 files together into a file named SAMPLE_R1.fastq.gz and SAMPLE_R2.fastq.gz.
+
+     Example: cat 3508_S148_L001_R2_001.fastq.gz 3508_S148_L002_R2_001.fastq.gz 3508_S148_L003_R2_001.fastq.gz 3508_S148_L004_R2_001.fastq.gz > 3508_S148_R2.fastq.gz
+
+
+
