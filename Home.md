@@ -66,4 +66,8 @@ Note: This wiki describes how to go from raw sequence data to results for target
      Example: cat 3508_S148_L001_R2_001.fastq.gz 3508_S148_L002_R2_001.fastq.gz 3508_S148_L003_R2_001.fastq.gz 3508_S148_L004_R2_001.fastq.gz > 3508_S148_R2.fastq.gz
 
 
+1. Move L00* files to a new directory. Unzip *.gz files
+
+gunzip *.gz
+
 
