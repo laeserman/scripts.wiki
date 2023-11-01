@@ -70,4 +70,6 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 gunzip *.gz
 
+1. Get your bait file. If using Angiosperms353, Download the mega353.zip file and filter for your taxon https://github.com/chrisjackson-pellicle/NewTargets
+
 
