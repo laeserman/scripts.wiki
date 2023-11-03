@@ -82,7 +82,8 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Retrieve intron sequences for each gene using the HybPiper retrieve sequences script. 
 
-1. Extract the longest sequence 
-
+1. Extract the longest sequence using the longest_seq.pl perl script
+     `perl longest_seq.pl input.fasta output.fasta`
+ 
 
 
