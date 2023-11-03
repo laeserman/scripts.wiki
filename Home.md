@@ -51,7 +51,7 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Learn to use screen and emacs. Screen is a unix program that allows you to start a program and leave it running even if you logout of the terminal. Emacs is a text editing program. Other equivalent programs include nano, vi, vim, etc. I prefer emacs because it automatically saves a copy of your previous file version in case you save a mistake.
 
-## Set Up Project Directories
+## Assemble Genes in each sample
 
 1. Make three project specific folders: 
      
@@ -78,7 +78,11 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Run HybPiper using the paired fastq files and the filtered mega353 (or other bait file) as the reference. 
 
+## Population Genomics Workflow
+
 1. Retrieve intron sequences for each gene using the HybPiper retrieve sequences script. 
+
+1. Extract the longest sequence 
 
 
 
