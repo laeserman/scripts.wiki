@@ -68,11 +68,11 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Move L00* files to a new directory. Unzip *.gz files
 
-gunzip *.gz
+     `gunzip *.gz`
 
 1. Get your bait file. If using Angiosperms353, Download the mega353.zip file and filter for your taxon https://github.com/chrisjackson-pellicle/NewTargets
 
 1. Run Trimmomatic. Remove adapters, poor quality sequence, and keep only paired reads.
 
-perl batchTrimmomatic TruSeq2-PE.fa libID.txt
+     `perl batchTrimmomatic TruSeq2-PE.fa libID.txt`
 
