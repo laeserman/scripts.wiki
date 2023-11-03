@@ -72,7 +72,13 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Get your bait file. If using Angiosperms353, Download the mega353.zip file and filter for your taxon https://github.com/chrisjackson-pellicle/NewTargets
 
-1. Run Trimmomatic. Remove adapters, poor quality sequence, and keep only paired reads.
+1. Run Trimmomatic, use the appropriate fasta file of adapter sequences for your kit. Common ones are included with the download of Trimmomatic. This step removes adapters, poor quality sequence, and keep only paired reads. You can delete the "unpaired" files, we won't use unpaired reads.
 
-     `perl batchTrimmomatic TruSeq2-PE.fa libID.txt`
+     `perl batchTrimmomatic.pl TruSeq2-PE.fa libID.txt`
+
+1. Run HybPiper using the paired fastq files and the filtered mega353 (or other bait file) as the reference. 
+
+1. Retrieve intron sequences for each gene using the HybPiper retrieve sequences script. 
+
+
 
