@@ -63,7 +63,8 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Move fastq.gz files into the Assembly folder. Each sample will come with 8 files named "L001" "L002" "L003" and "L004" for each read orientation, i.e. R1 and R2. Concatenate the 4 R1 files together into a file named SAMPLE_R1.fastq.gz and SAMPLE_R2.fastq.gz.
 
-     Example: cat 3508_S148_L001_R2_001.fastq.gz 3508_S148_L002_R2_001.fastq.gz 3508_S148_L003_R2_001.fastq.gz 3508_S148_L004_R2_001.fastq.gz > 3508_S148_R2.fastq.gz
+     Example: 
+     `cat 3508_S148_L001_R2_001.fastq.gz 3508_S148_L002_R2_001.fastq.gz 3508_S148_L003_R2_001.fastq.gz 3508_S148_L004_R2_001.fastq.gz > 3508_S148_R2.fastq.gz`
 
 
 1. Move L00* files to a new directory. Unzip *.gz files
@@ -80,10 +81,21 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 ## Population Genomics Workflow
 
-1. Retrieve intron sequences for each gene using the HybPiper retrieve sequences script. 
+1. Retrieve intron sequences for each gene using the HybPiper retrieve sequences script. Move the intron files into a new directory and move into that new directory.
 
-1. Extract the longest sequence using the longest_seq.pl perl script
-     `perl longest_seq.pl input.fasta output.fasta`
+1. Extract the longest sequence using the longest_seq.pl perl script. This will serve as your reference for SNP calling. The output here is reference.fasta, and the input is all the intron fasta files (hence *.fasta).
+     `perl longest_seq.pl reference.fasta *.fasta`
  
+1. Download and edit the variantcall_MOD.sh script to point to your install of gatk. 
 
+1. For each sample, run the variantcall_MOD.sh script. This was originally from https://github.com/lindsawi/HybSeq-SNP-Extraction with some modifications using the reference.fasta you just created as your reference for SNP calling. In this example S123 is your sample name. If gatk is failing from a memory issue, insert "--java-options "-Xmx8G"" after gatk in the script. Change the 8G to the correct amount of memory needed.
+     `bash variantcall_MOD.sh reference.fasta S123`
+
+1. After running variantcall_MOD.sh on all samples, move the newly created -g.vcf files for each sample into a new directory and move into that new directory.
+
+1. Run the GenotypesToPCA_MOD.sh script to compile each sample VCF file into one for the entire cohort of samples. The script will then run through other gatk programs to filter SNPs and indels. Note that Gatk will only flag SNPs as pass or fail, the VCF file then needs to be run through vcftools to actually remove SNPs that do not pass the filters. In this example, use the reference created above. For the $prefix field, use the name of the species/project you want to call the resulting cohort VCF file.
+
+     `bash GenotypesToPCA_MOD.sh reference.fasta Tpersistens`
+
+1. 
 
