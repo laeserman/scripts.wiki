@@ -1,6 +1,6 @@
 # **Phylogenomics and Population Genomics using Target Capture Data**
 
-Note: This wiki describes how to go from raw sequence data to results for target capture data with no coding background. Many of these steps have alternatives that you are free to explore. This just shows one approach. This tutorial also assumes you are working on a Windows computer with root access to install software. 
+Note: This wiki describes how to go from raw sequence data to results for target capture data with no coding background. Many of these steps have alternatives that you are free to explore. This just shows one approach. This tutorial also assumes you are working in Ubuntu or a Windows computer with Ubuntu for windows, either with root access to install software. 
 
 ## Download and install programs
 1. Install Ubuntu for Windows - https://learn.microsoft.com/en-us/windows/wsl/install; PUTTY is an alternative
