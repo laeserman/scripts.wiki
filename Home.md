@@ -119,6 +119,12 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
      `perl subsample.pl`
 
+1. You are now ready to analyze your data. Use all or a subset of these subsampled vcf files.
+
+1. One option is to use the R packages vcfR, adegenet, and hierfstat implemented in the PopGen.R script to calculate things like heterozygosity, inbreeding, build a PCA, and DAPC.
+
+
+
 
 
 
