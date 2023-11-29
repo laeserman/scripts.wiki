@@ -89,10 +89,6 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Remove genes with fewer than 50% of samples sequenced.
 
-1. Remove gene names from sequence names in fasta file
-
-     `sed -i 's/-.*//' *_introns.fasta`
-
 1. Extract the longest sequence using the longest_seq.pl perl script. This will serve as your reference for SNP calling. The output here is reference.fasta, and the input is all the intron fasta files (hence *.fasta).
 
      `perl longest_seq.pl reference.fasta *.fasta`
