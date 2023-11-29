@@ -53,6 +53,8 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Install VCFtools: https://vcftools.github.io/downloads.html
 
+1. Install perl
+
 ## Assemble Genes in each sample
 
 1. Make three project specific folders: 
@@ -110,4 +112,13 @@ Note: This wiki describes how to go from raw sequence data to results for target
      `vcftools --vcf Tpersistens.snp.filtered.nocall_filtered.vcf --out Tpersistens.hwe.vcf --recode --hwe`
 
 1. We now need to extract a single SNP per locus. Using the Tpersistens.hwe.vcf, extract the first three columns of the SNP portion of the VCF file. Create a CSV file with the headers: CHROM,POS,ID.
+
+1. In R, use the Create Subsample_SNPs_oneper.R script to create N number of subsets where you randomly sample one SNP per locus.
+
+1. Use VCFtools to create VCF files using the CSV files you created in R.
+
+     `perl subsample.pl`
+
+
+
 
