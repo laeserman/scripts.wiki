@@ -51,6 +51,8 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Learn to use screen and emacs. Screen is a unix program that allows you to start a program and leave it running even if you logout of the terminal. Emacs is a text editing program. Other equivalent programs include nano, vi, vim, etc. I prefer emacs because it automatically saves a copy of your previous file version in case you save a mistake.
 
+1. Install VCFtools: https://vcftools.github.io/downloads.html
+
 ## Assemble Genes in each sample
 
 1. Make three project specific folders: 
@@ -99,5 +101,8 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
      `bash GenotypesToPCA_MOD.sh reference.fasta Tpersistens`
 
-1. 
+1. Remove sites that do not pass quality filters using VCFtools. The "$prefix".snp.filtered.nocall.vcf file includes only SNPs that pass a hard filter and no indels.
 
+     `vcftools --vcf Tpersistens.snp.filtered.nocall.vcf --out Tpersistens.snp.filtered.nocall_filtered.vcf --recode --remove-filtered-all`
+
+1. Filter 
