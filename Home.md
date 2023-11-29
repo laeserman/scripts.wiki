@@ -92,6 +92,10 @@ Note: This wiki describes how to go from raw sequence data to results for target
 1. Extract the longest sequence using the longest_seq.pl perl script. This will serve as your reference for SNP calling. The output here is reference.fasta, and the input is all the intron fasta files (hence *.fasta).
 
      `perl longest_seq.pl reference.fasta *.fasta`
+
+1. Remove the sample names from the reference.fasta file.
+
+     Example: `sed -i 's/[0-9][0-9][0-9][0-9]_S[0-9][0-9][0-9]-//' Trillium_reference.fasta`
  
 1. Download and edit the variantcall_MOD.sh script to point to your install of gatk. 
 
