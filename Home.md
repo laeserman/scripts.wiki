@@ -87,6 +87,12 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Retrieve intron sequences for each gene using the HybPiper retrieve sequences script. Move the intron files into a new directory and move into that new directory.
 
+1. Remove genes with fewer than 50% of samples sequenced.
+
+1. Remove gene names from sequence names in fasta file
+
+     `sed -i 's/-.*//'`
+
 1. Extract the longest sequence using the longest_seq.pl perl script. This will serve as your reference for SNP calling. The output here is reference.fasta, and the input is all the intron fasta files (hence *.fasta).
 
      `perl longest_seq.pl reference.fasta *.fasta`
