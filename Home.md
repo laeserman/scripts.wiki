@@ -84,11 +84,13 @@ Note: This wiki describes how to go from raw sequence data to results for target
 1. Retrieve intron sequences for each gene using the HybPiper retrieve sequences script. Move the intron files into a new directory and move into that new directory.
 
 1. Extract the longest sequence using the longest_seq.pl perl script. This will serve as your reference for SNP calling. The output here is reference.fasta, and the input is all the intron fasta files (hence *.fasta).
+
      `perl longest_seq.pl reference.fasta *.fasta`
  
 1. Download and edit the variantcall_MOD.sh script to point to your install of gatk. 
 
 1. For each sample, run the variantcall_MOD.sh script. This was originally from https://github.com/lindsawi/HybSeq-SNP-Extraction with some modifications using the reference.fasta you just created as your reference for SNP calling. In this example S123 is your sample name. If gatk is failing from a memory issue, insert "--java-options "-Xmx8G"" after gatk in the script. Change the 8G to the correct amount of memory needed.
+
      `bash variantcall_MOD.sh reference.fasta S123`
 
 1. After running variantcall_MOD.sh on all samples, move the newly created -g.vcf files for each sample into a new directory and move into that new directory.
