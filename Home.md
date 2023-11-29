@@ -110,3 +110,4 @@ Note: This wiki describes how to go from raw sequence data to results for target
      `vcftools --vcf Tpersistens.snp.filtered.nocall_filtered.vcf --out Tpersistens.hwe.vcf --recode --hwe`
 
 1. We now need to extract a single SNP per locus. Using the Tpersistens.hwe.vcf, extract the first three columns of the SNP portion of the VCF file. Create a CSV file with the headers: CHROM,POS,ID.
+
