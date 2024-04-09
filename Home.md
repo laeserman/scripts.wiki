@@ -69,13 +69,13 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
 1. Copy fastq.gz files into the Assembly folder. This is where you will work with your files. You can move, delete, modify things here. Each sample will come with 8 files named "L001" "L002" "L003" and "L004" for each read orientation, i.e. R1 and R2. 
 
+1. Unzip the *.gz files.
+
+     `gunzip *.gz`
+
 1. Make a list of sample names and call it list.txt. Concatenate the 4 R1 and 4 R2 files together using the cat_fastq.pl perl script.
 
      `perl cat_fastq.pl list.txt`
-
-1. Move L00* files to a new directory. Unzip *.gz files
-
-     `gunzip *.gz`
 
 1. Get your bait file. If using Angiosperms353, Download the mega353.zip file and filter for your taxon https://github.com/chrisjackson-pellicle/NewTargets
 
