@@ -77,18 +77,27 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
      `perl cat_fastq.pl list.txt`
 
-Example list.txt
-     `S1
-      S2`
+     Example list.txt
 
-1. Get your bait file. If using Angiosperms353, Download the mega353.zip file and filter for your taxon https://github.com/chrisjackson-pellicle/NewTargets
+>     S1
+>     S2
+>     S3
 
 1. Create a file with your sample names and corresponding R1 and R2 file names. For example:
-     `S1
+Example list.txt
+
+>     S1     S1_R1.fastq
+>     S1     S1_R2.fastq
+>     S2     S2_R1.fastq
+>     S2     S2_R2.fastq
+>     S3     S3_R1.fastq
+>     S3     S3_R2.fastq
 
 1. Run Trimmomatic, use the appropriate fasta file of adapter sequences for your kit. Common ones are included with the download of Trimmomatic. This step removes adapters, poor quality sequence, and keep only paired reads. You can delete the "unpaired" files, we won't use unpaired reads.
 
      `perl batchTrimmomatic.pl TruSeq2-PE.fa libID.txt`
+
+1. Obtain your bait file. If using Angiosperms353, Download the mega353.zip file and filter for your taxon https://github.com/chrisjackson-pellicle/NewTargets
 
 1. Run HybPiper using the paired fastq files and the filtered mega353 (or other bait file) as the reference. 
 
