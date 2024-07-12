@@ -73,33 +73,36 @@ Note: This wiki describes how to go from raw sequence data to results for target
 
      `gunzip *.gz`
 
-1. Make a list of sample names and call it list.txt. Concatenate the 4 R1 and 4 R2 files together using the cat_fastq.pl perl script. The list should be a tab delimited list of sample names. Example below.
+1. Make a list of sample names and call it list.txt. The list should be a file with one sample name per line.
 
      `perl cat_fastq.pl list.txt`
 
      Example list.txt
 
->     S1
->     S2
->     S3
+     >     S1
+     >     S2
+     >     S3
 
-1. Create a file with your sample names and corresponding R1 and R2 file names. For example:
-Example list.txt
+1. Concatenate the 4 R1 and 4 R2 files together using the cat_fastq.pl perl script. 
 
->     S1     S1_R1.fastq
->     S1     S1_R2.fastq
->     S2     S2_R1.fastq
->     S2     S2_R2.fastq
->     S3     S3_R1.fastq
->     S3     S3_R2.fastq
+     `perl cat_fastq.pl list.txt`
 
-1. Run Trimmomatic, use the appropriate fasta file of adapter sequences for your kit. Common ones are included with the download of Trimmomatic. This step removes adapters, poor quality sequence, and keep only paired reads. You can delete the "unpaired" files, we won't use unpaired reads.
+1. Next, create a file called libID.txt with your sample names and corresponding R1 and R2 file names that were output from the last step. For example:
+
+     >     S1     S1_R1.fastq
+     >     S1     S1_R2.fastq
+     >     S2     S2_R1.fastq
+     >     S2     S2_R2.fastq
+     >     S3     S3_R1.fastq
+     >     S3     S3_R2.fastq
+
+1. Run Trimmomatic. First, edit the batchTrimmomatic.pl script (found in this repository) to point to your version of Trimmomatic. Use the appropriate fasta file of adapter sequences for your kit. Common ones are included with the download of Trimmomatic in the adapter folder. This step removes adapters, poor quality sequence, and keep only paired reads. You can delete the "unpaired" files, we won't use unpaired reads.
 
      `perl batchTrimmomatic.pl TruSeq2-PE.fa libID.txt`
 
 1. Obtain your bait file. If using Angiosperms353, Download the mega353.zip file and filter for your taxon https://github.com/chrisjackson-pellicle/NewTargets
 
-1. Run HybPiper using the paired fastq files and the filtered mega353 (or other bait file) as the reference. 
+1. Run HybPiper using the paired fastq files and the filtered mega353 (or other bait file) as the reference. Refer to the HybPiper wiki for instructions on how to run HybPiper.
 
 ## Population Genomics Workflow
 
