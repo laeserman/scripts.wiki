@@ -2,7 +2,7 @@
 
 Note: This wiki describes how to go from raw sequence data to results for target capture data with no coding background. Many of these steps have alternatives that you are free to explore. This just shows one approach. This tutorial also assumes you are working in Ubuntu or a Windows computer with Ubuntu for windows, either with root access to install software. 
 
-## Download and install programs
+## Download and Install Programs
 1. Install Ubuntu for Windows - https://learn.microsoft.com/en-us/windows/wsl/install; PUTTY is an alternative
 
 1. Download and install Filezilla Client - https://filezilla-project.org/
@@ -61,21 +61,19 @@ Note: This wiki describes how to go from raw sequence data to results for target
      
      Data - this is for permanent data storage
      
-     Assembly
+     Assembly - this is for assembling reads into genes
      
-     Analysis
+     Analysis - this is for downstream population genetic or phylogenetic analysis
 
 1. Copy fastq.gz files into the Data folder. Do not touch these files, these are your raw data files.
 
-1. Copy fastq.gz files into the Assembly folder. This is where you will work with your files. You can move, delete, modify things here. Each sample will come with 8 files named "L001" "L002" "L003" and "L004" for each read orientation, i.e. R1 and R2. 
+1. Also copy fastq.gz files into the Assembly folder. You can move, delete, modify things here. Each sample will come with 8 files named "L001" "L002" "L003" and "L004" for each read orientation, i.e. R1 and R2. 
 
 1. Unzip the *.gz files.
 
      `gunzip *.gz`
 
 1. Make a list of sample names and call it list.txt. The list should be a file with one sample name per line.
-
-     `perl cat_fastq.pl list.txt`
 
      Example list.txt
 
